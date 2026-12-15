@@ -75,3 +75,4 @@ Yes. The two versions use separate settings folders and separate install directo
 Marmoset Hexels 4 is developed and published by Marmoset LLC. Windows is a trademark of Microsoft Corporation. Project files, palettes, and presets are stored per user, so keep a backup of your settings folder before major upgrades.
 
 <!-- m:675e92256c -->
+
